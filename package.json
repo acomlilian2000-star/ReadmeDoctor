@@ -1,0 +1,25 @@
+{
+  "name": "readme-doctor",
+  "version": "1.0.0",
+  "description": "A CLI that audits GitHub repositories for open-source contributor readiness.",
+  "type": "module",
+  "bin": {
+    "readme-doctor": "dist/index.js"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
