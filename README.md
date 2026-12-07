@@ -34,7 +34,7 @@ ReadmeDoctor checks for a README, license, contribution guide, code of conduct, 
 
 ```text
 ReadmeDoctor — facebook/react
-Overall Health Score: 90/100 — Healthy
+Overall Health Score: 80/100 — Healthy
 
   ✓ README.md (+25 pts)
   ✓ LICENSE (+20 pts)
